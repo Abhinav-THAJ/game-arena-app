@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="GX Arena Gaming Centre - Book gaming stations, PS5, RTX 4090 PCs, VR, and compete in tournaments in Ahmedabad and Gandhinagar. Premium gaming experience.">
+  <meta name="keywords" content="gaming centre, gaming cafe, book gaming PC, PS5 rental, VR gaming, Ahmedabad gaming, Gandhinagar gaming, esports, gaming tournament, GX Arena">
+  <meta name="author" content="GX Arena Gaming Centre">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GX Arena - Premier Gaming Centre | Ahmedabad & Gandhinagar">
+  <meta property="og:description" content="Experience next-gen gaming with RTX 4090 PCs, PS5 Pro, VR, and tournaments. Book your slot now!">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1200">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GX Arena - Premier Gaming Centre">
+  <meta name="twitter:description" content="Book gaming PCs, PS5, Xbox, VR and compete in tournaments in Ahmedabad & Gandhinagar.">
+
+  <!-- iOS / PWA -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="GX Arena">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#030310">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>GX Arena - Premier Gaming Centre | Ahmedabad & Gandhinagar</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    body {
+      background-color: #030310;
+      margin: 0;
+      padding: 0;
+    }
+    /* Loading screen while Flutter initializes */
+    #loading {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #030310;
+      z-index: 9999;
+      font-family: 'Outfit', sans-serif;
+    }
+    #loading .logo {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, #00F5FF, #9B59FF);
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      font-weight: 900;
+      color: #030310;
+      margin-bottom: 20px;
+      box-shadow: 0 0 30px rgba(0, 245, 255, 0.4);
+      animation: pulse 1.5s ease-in-out infinite;
+    }
+    #loading p { color: #6060A0; font-size: 12px; letter-spacing: 3px; margin: 0; }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 20px rgba(0, 245, 255, 0.3); }
+      50% { box-shadow: 0 0 40px rgba(0, 245, 255, 0.6); }
+    }
+  </style>
+</head>
+<body>
+  <div id="loading">
+    <div class="logo">GX</div>
+    <p>LOADING THE ARENA...</p>
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', function() {
+      const loader = document.getElementById('loading');
+      if (loader) {
+        loader.style.transition = 'opacity 0.5s';
+        loader.style.opacity = '0';
+        setTimeout(() => loader.remove(), 500);
+      }
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
